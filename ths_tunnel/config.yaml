@@ -1,0 +1,24 @@
+name: THS Tunnel
+version: "1.0.0"
+slug: ths_tunnel
+description: Beveiligde verbinding met het team van The House Is Safe (Tailscale, aanmelden met een eenmalige sleutel).
+arch:
+  - aarch64
+  - amd64
+startup: services
+boot: auto
+init: false
+host_network: true
+privileged:
+  - NET_ADMIN
+  - NET_RAW
+devices:
+  - /dev/net/tun
+options:
+  authkey: ""
+  hostname: ""
+  tags: "tag:hub"
+schema:
+  authkey: password
+  hostname: str
+  tags: str
