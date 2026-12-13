@@ -1,8 +1,8 @@
 {
-  "versieCode": 8,
-  "versieNaam": "0.7.1",
+  "versieCode": 9,
+  "versieNaam": "0.7.2",
   "minimum": 1,
   "url": "https://github.com/hanscumps-sys/ths-addons/releases/latest/download/TheHouseIsSafe.apk",
-  "nieuw": "Installatie: gaat verder als de hub de laatste stap weigert. Het team rondt die op afstand af.",
-  "nieuw_en": "Setup: continues when the hub refuses the last step. The team finishes it remotely."
+  "nieuw": "Plannen: worden ook getoond als de hub op het thuisnetwerk de aanmelding weigert.",
+  "nieuw_en": "Floor plans: also shown when the hub refuses the login on the home network."
 }
