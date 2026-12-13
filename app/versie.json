@@ -1,8 +1,8 @@
 {
-  "versieCode": 10,
-  "versieNaam": "0.7.3",
+  "versieCode": 11,
+  "versieNaam": "0.7.4",
   "minimum": 1,
   "url": "https://github.com/hanscumps-sys/ths-addons/releases/latest/download/TheHouseIsSafe.apk",
-  "nieuw": "Hub zoeken: vindt de hub ook als die op een andere poort draait.",
-  "nieuw_en": "Finding the hub: also finds it when it runs on another port."
+  "nieuw": "Installatie: werkt ook opnieuw op een hub die al geïnstalleerd is.",
+  "nieuw_en": "Setup: also works again on a hub that is already set up."
 }
