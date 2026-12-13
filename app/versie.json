@@ -1,8 +1,8 @@
 {
-  "versieCode": 9,
-  "versieNaam": "0.7.2",
+  "versieCode": 10,
+  "versieNaam": "0.7.3",
   "minimum": 1,
   "url": "https://github.com/hanscumps-sys/ths-addons/releases/latest/download/TheHouseIsSafe.apk",
-  "nieuw": "Plannen: worden ook getoond als de hub op het thuisnetwerk de aanmelding weigert.",
-  "nieuw_en": "Floor plans: also shown when the hub refuses the login on the home network."
+  "nieuw": "Hub zoeken: vindt de hub ook als die op een andere poort draait.",
+  "nieuw_en": "Finding the hub: also finds it when it runs on another port."
 }
