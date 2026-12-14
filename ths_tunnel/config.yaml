@@ -1,5 +1,5 @@
 name: THS Tunnel
-version: "1.1.0"
+version: "1.1.1"
 slug: ths_tunnel
 description: Beveiligde verbinding met het team van The House Is Safe (Tailscale, aanmelden met een eenmalige sleutel).
 arch:
