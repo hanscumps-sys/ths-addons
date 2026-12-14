@@ -1,8 +1,8 @@
 {
-  "versieCode": 13,
-  "versieNaam": "0.7.6",
+  "versieCode": 14,
+  "versieNaam": "0.7.7",
   "minimum": 1,
   "url": "https://github.com/hanscumps-sys/ths-addons/releases/latest/download/TheHouseIsSafe.apk",
-  "nieuw": "Box op wifi zetten vanuit de app, sensoren live testen, zoomen op het plan.",
-  "nieuw_en": "Put the box on Wi-Fi from the app, test sensors live, zoom on the plan."
+  "nieuw": "SOS met locatie en batterij, Alles goed sluit alle meldingen, alarm stopt na 30 seconden.",
+  "nieuw_en": "SOS with location and battery, All good closes all alerts, alarm stops after 30 seconds."
 }
