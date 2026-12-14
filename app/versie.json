@@ -1,8 +1,8 @@
 {
-  "versieCode": 14,
-  "versieNaam": "0.7.7",
+  "versieCode": 15,
+  "versieNaam": "0.7.8",
   "minimum": 1,
   "url": "https://github.com/hanscumps-sys/ths-addons/releases/latest/download/TheHouseIsSafe.apk",
-  "nieuw": "SOS met locatie en batterij, Alles goed sluit alle meldingen, alarm stopt na 30 seconden.",
-  "nieuw_en": "SOS with location and battery, All good closes all alerts, alarm stops after 30 seconds."
+  "nieuw": "Kaart bij SOS en valalarm, installatie zoekt de box ook via de beveiligde tunnel.",
+  "nieuw_en": "Map with SOS and fall alerts, setup also finds the box via the secure tunnel."
 }
