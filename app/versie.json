@@ -1,8 +1,8 @@
 {
-  "versieCode": 15,
-  "versieNaam": "0.7.8",
+  "versieCode": 16,
+  "versieNaam": "0.7.9",
   "minimum": 1,
   "url": "https://github.com/hanscumps-sys/ths-addons/releases/latest/download/TheHouseIsSafe.apk",
-  "nieuw": "Kaart bij SOS en valalarm, installatie zoekt de box ook via de beveiligde tunnel.",
-  "nieuw_en": "Map with SOS and fall alerts, setup also finds the box via the secure tunnel."
+  "nieuw": "Na de installatie verdwijnt de knop 'Box op wifi zetten' als de box al op wifi staat.",
+  "nieuw_en": "After setup the 'Put box on Wi-Fi' button is hidden when the box is already on Wi-Fi."
 }
