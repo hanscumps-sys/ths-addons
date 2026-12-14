@@ -3,5 +3,7 @@ ARG BUILD_FROM
 FROM tailscale/tailscale:stable
 RUN apk add --no-cache jq
 COPY run.sh /run.sh
-RUN chmod a+x /run.sh
+COPY zet_proxy.sh /zet_proxy.sh
+COPY serve.json /serve.json
+RUN chmod a+x /run.sh /zet_proxy.sh
 CMD ["/run.sh"]
