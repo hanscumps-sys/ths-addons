@@ -2,6 +2,7 @@
 # Leest de opties van de add-on en start Tailscale via containerboot.
 # Met funnel (standaard aan) krijgt de box ook een publiek https-adres: https://<hostname>.<tailnet>.ts.net.
 # Zo bereikt de app de box over internet, ook zonder Tailscale op de gsm. Home Assistant vraagt altijd aanmelding.
+# Tailscale ontcijfert het https-verkeer en geeft het als gewone TCP door aan Home Assistant.
 set -e
 OPT=/data/options.json
 export TS_AUTHKEY="$(jq -r '.authkey // ""' $OPT)"
@@ -21,8 +22,10 @@ if [ "$FUNNEL" = "true" ]; then
     if [ -f "$CONF" ]; then
         P="$(sed -n 's/^[[:space:]]*server_port:[[:space:]]*\([0-9][0-9]*\).*/\1/p' "$CONF" | head -n1)"
         [ -n "$P" ] && POORT="$P"
-        /zet_proxy.sh "$CONF" || echo "THS Tunnel: kon de proxy-instelling niet zetten"
     fi
+    # Het publieke adres stuurt de versleutelde verbinding als gewone TCP door naar Home Assistant (geen
+    # HTTP-proxy). Zo voegt de tunnel geen X-Forwarded-For toe en hoeft Home Assistant niets te weten
+    # van een proxy: geen aanpassing in configuration.yaml nodig, op elke box hetzelfde.
     sed "s/__POORT__/$POORT/" /serve.json > /data/serve.json
     export TS_SERVE_CONFIG=/data/serve.json
     echo "THS Tunnel: publiek adres aan, voorlopig naar poort $POORT"
