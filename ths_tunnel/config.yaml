@@ -1,5 +1,5 @@
 name: THS Tunnel
-version: "1.0.0"
+version: "1.1.0"
 slug: ths_tunnel
 description: Beveiligde verbinding met het team van The House Is Safe (Tailscale, aanmelden met een eenmalige sleutel).
 arch:
@@ -14,11 +14,15 @@ privileged:
   - NET_RAW
 devices:
   - /dev/net/tun
+map:
+  - homeassistant_config:rw
 options:
   authkey: ""
   hostname: ""
   tags: "tag:hub"
+  funnel: true
 schema:
   authkey: password
   hostname: str
   tags: str
+  funnel: bool?
