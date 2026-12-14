@@ -1,8 +1,8 @@
 {
-  "versieCode": 12,
-  "versieNaam": "0.7.5",
+  "versieCode": 13,
+  "versieNaam": "0.7.6",
   "minimum": 1,
   "url": "https://github.com/hanscumps-sys/ths-addons/releases/latest/download/TheHouseIsSafe.apk",
-  "nieuw": "Instellingen: knop om de box terug te zetten naar de fabrieksinstellingen.",
-  "nieuw_en": "Settings: button to reset the box to factory settings."
+  "nieuw": "Box op wifi zetten vanuit de app, sensoren live testen, zoomen op het plan.",
+  "nieuw_en": "Put the box on Wi-Fi from the app, test sensors live, zoom on the plan."
 }
