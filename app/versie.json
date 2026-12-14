@@ -1,8 +1,8 @@
 {
-  "versieCode": 16,
-  "versieNaam": "0.7.9",
+  "versieCode": 17,
+  "versieNaam": "0.7.10",
   "minimum": 1,
   "url": "https://github.com/hanscumps-sys/ths-addons/releases/latest/download/TheHouseIsSafe.apk",
-  "nieuw": "Na de installatie verdwijnt de knop 'Box op wifi zetten' als de box al op wifi staat.",
-  "nieuw_en": "After setup the 'Put box on Wi-Fi' button is hidden when the box is already on Wi-Fi."
+  "nieuw": "Plan beter leesbaar. Tik op een sensor om naam, ruimte of plaats op het plan te wijzigen.",
+  "nieuw_en": "Floor plan easier to read. Tap a sensor to change its name, room or place on the plan."
 }
