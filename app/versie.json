@@ -1,8 +1,8 @@
 {
-  "versieCode": 11,
-  "versieNaam": "0.7.4",
+  "versieCode": 12,
+  "versieNaam": "0.7.5",
   "minimum": 1,
   "url": "https://github.com/hanscumps-sys/ths-addons/releases/latest/download/TheHouseIsSafe.apk",
-  "nieuw": "Installatie: werkt ook opnieuw op een hub die al geïnstalleerd is.",
-  "nieuw_en": "Setup: also works again on a hub that is already set up."
+  "nieuw": "Instellingen: knop om de box terug te zetten naar de fabrieksinstellingen.",
+  "nieuw_en": "Settings: button to reset the box to factory settings."
 }
