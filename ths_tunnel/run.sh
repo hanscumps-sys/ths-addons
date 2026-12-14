@@ -25,7 +25,25 @@ if [ "$FUNNEL" = "true" ]; then
     fi
     sed "s/__POORT__/$POORT/" /serve.json > /data/serve.json
     export TS_SERVE_CONFIG=/data/serve.json
-    echo "THS Tunnel: publiek adres aan, naar Home Assistant op poort $POORT"
+    echo "THS Tunnel: publiek adres aan, voorlopig naar poort $POORT"
+    # Op welke poort Home Assistant echt luistert, zien we pas als het draait (8123, of 80 bij sommige boxen).
+    # containerboot volgt dit bestand: als de poort verandert, past het publieke adres zich vanzelf aan.
+    (
+        HUIDIG="$POORT"
+        while true; do
+            for P in 8123 80; do
+                if wget -q -T 5 -O /dev/null "http://127.0.0.1:$P/manifest.json" 2>/dev/null; then
+                    if [ "$P" != "$HUIDIG" ]; then
+                        sed "s/__POORT__/$P/" /serve.json > /data/serve.json.nieuw && mv /data/serve.json.nieuw /data/serve.json
+                        echo "THS Tunnel: Home Assistant luistert op poort $P, publiek adres aangepast"
+                        HUIDIG="$P"
+                    fi
+                    break
+                fi
+            done
+            sleep 60
+        done
+    ) &
 fi
 
 echo "THS Tunnel start als ${TS_HOSTNAME:-hub}"
