@@ -1,8 +1,8 @@
 {
-  "versieCode": 18,
-  "versieNaam": "0.7.11",
+  "versieCode": 19,
+  "versieNaam": "0.7.12",
   "minimum": 1,
   "url": "https://github.com/hanscumps-sys/ths-addons/releases/latest/download/TheHouseIsSafe.apk",
-  "nieuw": "SOS door een volumeknop 5 seconden in te houden. Sensoren nakijken vanuit de bewoner-app. Plannen blijven bewaard op de box.",
-  "nieuw_en": "SOS by holding a volume button for 5 seconds. Check sensors from the resident app. Floor plans stay saved on the box."
+  "nieuw": "Valdetectie slimmer: geen alarm meer als je gewoon verder beweegt, luider alarm, volumeknop = Ik ben OK. Nieuwe boxen krijgen bij de installatie meteen een internetadres. Het team kan op vraag 10 minuten live meekijken.",
+  "nieuw_en": "Smarter fall detection: no alarm when you simply keep moving, louder alarm, volume button = I'm OK. New boxes get an internet address during installation. The team can watch live for 10 minutes on request."
 }
