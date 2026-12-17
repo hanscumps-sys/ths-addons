@@ -1,5 +1,5 @@
 name: THS Bewoner
-version: "1.0.0"
+version: "1.0.1"
 slug: ths_bewoner
 description: Ontvangt de gegevens van de gsm van de bewoner en bewaart ze op de hub. Stuurt 's avonds een dagsamenvatting naar de familie.
 arch:
