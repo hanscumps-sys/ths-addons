@@ -43,7 +43,7 @@ def verwerk(ts, t, d, stappen_vandaag=None):
                  {"friendly_name": "Gsm bewoner batterij", "unit_of_measurement": "%", "device_class": "battery"})
     elif t in MELDINGEN:
         a = {"friendly_name": "Laatste melding bewoner", "icon": "mdi:alert", "tijd": tijd(ts)}
-        for k in ("g", "kanteling", "sd", "stappen", "reden"):
+        for k in ("g", "kanteling", "sd", "stappen", "reden", "ruw"):
             if k in d:
                 a[k] = d[k]
         _zet("sensor.ths_bewoner_laatste_melding", MELDINGEN[t], a)
